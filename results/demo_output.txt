@@ -1,0 +1,24 @@
+=== MINI-COURIER PLANNER ===
+
+1) Priority/deadline sorted parcels:
+P05 -> priority 5, deadline 6, weight 1kg, value 60
+P03 -> priority 5, deadline 8, weight 3kg, value 120
+P01 -> priority 5, deadline 10, weight 2kg, value 90
+P02 -> priority 4, deadline 12, weight 4kg, value 150
+P06 -> priority 3, deadline 14, weight 2kg, value 75
+P04 -> priority 3, deadline 15, weight 5kg, value 180
+
+2) Knapsack capacity: 10kg | selected: ['P05', 'P03', 'P01', 'P02'] | weight=10kg | value=420
+
+3) Dijkstra shortest paths from Warehouse:
+Warehouse -> Warehouse: distance 0 | path Warehouse
+Warehouse -> A: distance 4 | path Warehouse -> A
+Warehouse -> B: distance 6 | path Warehouse -> B
+Warehouse -> C: distance 7 | path Warehouse -> C
+Warehouse -> D: distance 9 | path Warehouse -> D
+Warehouse -> E: distance 8 | path Warehouse -> E
+
+4) Nearest-neighbor delivery route: Warehouse -> A -> B -> C -> E -> Warehouse
+Route distance (shortest-path distances between stops): 21
+
+5) Delivery stops from selected parcels: ['A', 'B', 'C', 'E']

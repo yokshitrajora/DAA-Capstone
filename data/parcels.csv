@@ -1,0 +1,7 @@
+id,destination,weight_kg,value,deadline_hour,priority
+P01,A,2,90,10,5
+P02,B,4,150,12,4
+P03,C,3,120,8,5
+P04,D,5,180,15,3
+P05,E,1,60,6,5
+P06,B,2,75,14,3
